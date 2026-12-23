@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Details | Krishna Virkhede</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a href="#projectMain" class="skip-link">Skip to project details</a>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand-logo">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Krishna Virkhede</span>
+        </a>
+        <nav aria-label="Project Navigation">
+          <ul class="nav-links">
+            <li><a href="./index.html#home">Home</a></li>
+            <li><a href="./index.html#projects">Projects</a></li>
+            <li><a href="./index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="projectMain" class="detail-page">
+      <div class="container">
+        <a href="./index.html#projects" class="back-link">&larr; Back to all projects</a>
+        <article class="card detail-card" id="projectDetailContainer" aria-live="polite">
+          <p class="section-subtitle">Loading project details...</p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="currentYear"></span> Krishna Virkhede.</p>
+        <div class="footer-links">
+          <a href="./index.html">Portfolio</a>
+          <a href="/admin">Admin</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/project-detail.js"></script>
+  </body>
+</html>
+
